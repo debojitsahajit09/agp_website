@@ -1,0 +1,20 @@
+# Aryabhata Ganit Pathshala website
+
+The website of আর্যভট্ট গণিত পাঠশালা, রাজবাড়ী. Plain HTML, CSS and JavaScript. No build step and no packages.
+
+## কী কোথায় বদলাবেন
+
+| কী | কোথায় |
+|---|---|
+| Event, কমিটি, উপদেষ্টা, বাণী, ক্লাসের তারিখ | `data.js` |
+| কমিটি ও উপদেষ্টার একক ছবি | `images/people/` |
+| Facebook-এর তৈরি photo card | `images/cards/` |
+| Design ও পৃষ্ঠার লেখা | `index.html` |
+
+ছবির file-এর নাম হবে নামের ছোট হাতের ইংরেজি রূপ, যেমন `nadid-hossain-ador.jpg`। পুরো তালিকা `images/people/photo-names.txt`-এ আছে। ঠিক নামে ছবি রাখলে নিজে থেকেই বসে যাবে।
+
+## Deploy on Vercel
+
+Import this repository, choose the framework preset **Other**, leave the build command and output directory empty, and deploy. Every later push to `main` updates the site.
+
+Fonts: STIX Two Text, Source Sans 3 and Tiro Bangla, all under the SIL Open Font License 1.1.

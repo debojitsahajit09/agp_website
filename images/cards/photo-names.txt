@@ -1,0 +1,36 @@
+ছবির file-এর নাম হুবহু এভাবে দিন (JPG, খাড়া ৪:৫ মাপ ভালো):
+
+rezaul-karim.jpg   =   Rezaul Karim, Founder
+shafayat-ahammed-sifat.jpg   =   Shafayat Ahammed Sifat, President
+nadid-hossain-ador.jpg   =   Nadid Hossain Ador, General Secretary
+aminul-islam.jpg   =   Aminul Islam, Vice President (Academic)
+mehedi-hasan-mreedul.jpg   =   Mehedi Hasan Mreedul, Vice President (Organizing)
+fardin-bari.jpg   =   Fardin Bari, Vice President (Finance)
+md-raihan-ullah-rudro.jpg   =   Md. Raihan Ullah Rudro, Vice President (Communication)
+masfik-hasan.jpg   =   Masfik Hasan, Vice President (Event Management)
+maksudur-rahman-tonmoy.jpg   =   Maksudur Rahman (Tonmoy), Joint Secretary
+shaharear-hossain-udoy.jpg   =   Shaharear Hossain (Udoy), Joint Secretary
+md-emon-sarder.jpg   =   Md. Emon Sarder, Treasurer
+md-haris-ul-islam.jpg   =   Md Haris-Ul-Islam, Assistant Treasurer
+rubaiya-sultana-srishty.jpg   =   Rubaiya Sultana Srishty, Academic Coordinator
+nazmul-ahsan-shakib.jpg   =   Nazmul Ahsan Shakib, Academic Coordinator
+md-rayhan-bishwas.jpg   =   Md Rayhan Bishwas, Assistant Academic Coordinator
+muhaimin-ahmed.jpg   =   Muhaimin Ahmed, Organizing Secretary
+a-n-m-ansari-nabil.jpg   =   A. N. M Ansari (Nabil), Organizing Secretary
+shafayet-rudro.jpg   =   Shafayet Rudro, Assistant Organizing Secretary
+puja-das.jpg   =   Puja Das, Assistant Organizing Secretary
+muzahid-islam.jpg   =   Muzahid Islam, Office Secretary
+akram-choudhury.jpg   =   Akram Choudhury, Publication Secretary
+mahbubul-hasan-sijan.jpg   =   Mahbubul Hasan Sijan, Assistant Publication Secretary
+emtius-hasan-risat.jpg   =   Emtius Hasan Risat, Publicity Secretary
+ihsanul-islam-tanim.jpg   =   Ihsanul Islam Tanim, Assistant Publicity Secretary
+naziah-anjum.jpg   =   Naziah Anjum, Assistant Publicity Secretary
+humayra-khan-doa.jpg   =   Humayra Khan Doa, Executive Member
+amit-das.jpg   =   Amit Das, Executive Member
+enamul-karim-dipto.jpg   =   Enamul Karim Dipto, Executive Member
+debojit-saha-jit.jpg   =   Debojit Saha Jit, Executive Member
+md-shafayet-bishwas.jpg   =   Md Shafayet Bishwas, Executive Member
+rohan-datta.jpg   =   Rohan Datta, Executive Member
+wahid-tausif-sejan.jpg   =   Wahid Tausif Sejan, Executive Member
+ashik-ilahi-alif.jpg   =   Ashik Ilahi Alif, Executive Member
+saif-alam-rohit.jpg   =   Saif Alam Rohit, Executive Member
