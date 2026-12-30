@@ -18,3 +18,12 @@ The website of আর্যভট্ট গণিত পাঠশালা, র�
 Import this repository, choose the framework preset **Other**, leave the build command and output directory empty, and deploy. Every later push to `main` updates the site.
 
 Fonts: STIX Two Text, Source Sans 3 and Tiro Bangla, all under the SIL Open Font License 1.1.
+
+## শুক্রবারের ক্লাসের নোট যোগ করা
+
+1. PDF ফাইলটি `notes/` ফোল্ডারে রাখুন, যেমন `notes/physics-8-january.pdf`।
+2. `data.js`-এ `classHelp`-এর ভেতর বিষয়টি খুঁজে `notes: []`-এ একটি লাইন দিন:
+
+   `["Notes, 8 January", "notes/physics-8-january.pdf", "Motion in a straight line"]`
+
+নোটটি Resources পেজে ওই বিষয়ের সবার ওপরে দেখাবে।

@@ -25,6 +25,32 @@ window.AGP = {
     { name: "Nadid Hossain Ador", role: "General Secretary", message: "" }
   ],
 
+  /* ---------- Help for the Friday classes. Each link: [title, address, what it is for].
+     Class notes of your own go in "notes" and show first, for example
+     ["Notes, 8 January", "notes/physics-8-january.pdf", "Motion in a straight line"]. ---------- */
+  classHelp: {
+    everyone: [
+      ["NCTB textbooks", "https://nctb.gov.bd/pages/publications", "The official school textbooks, from the National Curriculum and Textbook Board."],
+      ["Khan Academy in Bangla", "https://bn.khanacademy.org/", "Free video lessons and exercises in Bangla."]
+    ],
+    subjects: [
+      { name: "Mathematics", bn: "গণিত", sign: "a² + b²", topics: ["Number theory", "Geometry", "Algebra", "Combinatorics"], notes: [], links: [
+        ["Alcumus", "https://artofproblemsolving.com/alcumus", "Practice problems that get harder as you improve. Needs a free account."],
+        ["Art of Problem Solving resources", "https://artofproblemsolving.com/resources", "Free tools and reading for people who like problems."],
+        ["BdMO question papers", "https://matholympiad.org.bd/bdmo-questions", "Try one regional problem before each class."]] },
+      { name: "Physics", bn: "পদার্থবিজ্ঞান", sign: "F = ma", topics: ["Motion", "Force and energy", "Light", "Electricity"], notes: [], links: [
+        ["PhET simulations", "https://phet.colorado.edu/", "Change the forces, springs and circuits yourself and watch what happens."],
+        ["OpenStax physics books", "https://openstax.org/k12/physics", "Free physics textbooks to read online."]] },
+      { name: "Chemistry", bn: "রসায়ন", sign: "H₂O", topics: ["Atoms", "Periodic table", "Bonding", "Reactions"], notes: [], links: [
+        ["PhET simulations", "https://phet.colorado.edu/", "Build atoms and molecules on the screen. Choose Chemistry in the menu."],
+        ["OpenStax science books", "https://openstax.org/new-subjects/science-books", "Free chemistry textbooks, with other sciences."]] },
+      { name: "Robotics", bn: "রোবোটিক্স", sign: "while (1)", topics: ["Circuits", "Sensors", "Arduino", "Programming"], notes: [], links: [
+        ["Getting started with Arduino", "https://docs.arduino.cc/learn/starting-guide/getting-started-arduino", "What the board, sensors and motors do."],
+        ["Arduino built-in examples", "https://docs.arduino.cc/built-in-examples/", "Short programs to try one at a time, starting with a blinking light."],
+        ["Tinkercad Circuits", "https://www.tinkercad.com", "Build and test a circuit in the browser, with no kit. Needs a free account."]] }
+    ]
+  },
+
   /* ---------- Olympiad resources. Each link: [title, address, what it is for]. ---------- */
   resources: [
     { name: "Math Olympiad", bn: "গণিত অলিম্পিয়াড", sign: "∑", links: [
