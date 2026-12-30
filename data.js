@@ -25,6 +25,33 @@ window.AGP = {
     { name: "Nadid Hossain Ador", role: "General Secretary", message: "" }
   ],
 
+  /* ---------- Olympiad resources. Each link: [title, address, what it is for]. ---------- */
+  resources: [
+    { name: "Math Olympiad", bn: "গণিত অলিম্পিয়াড", sign: "∑", links: [
+      ["BdMO question papers", "https://matholympiad.org.bd/bdmo-questions", "Past regional and national papers from the Bangladesh Mathematical Olympiad."],
+      ["BdMO book list", "https://matholympiad.org.bd/math-related-book-list", "Books the olympiad committee suggests."],
+      ["IMO problems", "https://www.imo-official.org/problems.aspx", "Every International Mathematical Olympiad paper since 1959."],
+      ["Where do I start?", "https://web.evanchen.cc/wherestart.html", "Evan Chen's guide for beginners to proof problems, with books and practice sources."]] },
+    { name: "Physics Olympiad", bn: "ফিজিক্স অলিম্পিয়াড", sign: "λ", links: [
+      ["Bangladesh Physics Olympiad", "https://www.bdpho.org", "The website of the national olympiad."],
+      ["IPhO past papers", "https://www.ipho-new.org/documentations/#Past-IPhO-Problems-and-Solutions", "International Physics Olympiad problems with solutions."]] },
+    { name: "Robot Olympiad", bn: "রোবট অলিম্পিয়াড", sign: "⚙", links: [
+      ["World Robot Olympiad Bangladesh", "https://wrobd.org/", "Seasons, categories and national rulebooks."],
+      ["World Robot Olympiad", "https://wro-association.org/", "The international site, with game rules for each season."]] },
+    { name: "Chemistry Olympiad", bn: "রসায়ন অলিম্পিয়াড", sign: "⬡", links: [
+      ["IChO preparatory problems", "https://www.icho.sk/preparatory-problems/", "Practice sets with solutions, from 2001 to 2019."],
+      ["IChO competition problems", "https://www.icho.sk/competition-problems/", "Past papers of the International Chemistry Olympiad."]] },
+    { name: "Informatics Olympiad", bn: "ইনফরমেটিক্স অলিম্পিয়াড", sign: "{ }", links: [
+      ["International Olympiad in Informatics", "https://ioinformatics.org", "The official site, with contests, tasks and a journal."],
+      ["BdOI 2016 problems", "https://codeforces.com/topic/49859/en2", "A past Bangladesh informatics contest to try on Codeforces."]] },
+    { name: "Astronomy Olympiad", bn: "জ্যোতির্বিজ্ঞান অলিম্পিয়াড", sign: "☉", links: [
+      ["Bangladesh Olympiad on Astronomy and Astrophysics", "https://bdoaa.org", "Registration, syllabus and past papers."]] },
+    { name: "Biology Olympiad", bn: "জীববিজ্ঞান অলিম্পিয়াড", sign: "✿", links: [
+      ["Bangladesh Biology Olympiad", "https://bdbo.org", "Syllabus, question pattern and sample questions."]] },
+    { name: "More practice papers", bn: "আরও অনুশীলন", sign: "✎", links: [
+      ["Indian national olympiad papers", "https://olympiads.hbcse.tifr.res.in/?p=8536", "Question papers in mathematics, physics, chemistry, biology, astronomy and junior science."]] }
+  ],
+
   /* ---------- Executive Committee 2026 ---------- */
   committee: [
     ["President", ["Shafayat Ahammed Sifat"]],
@@ -51,7 +78,7 @@ window.AGP = {
 
   /* ---------- Upcoming events. When one is over, move it to "past". ---------- */
   upcoming: [
-    { start: "2027-01-01", end: "2027-01-01", title: "Shiter Onkoshala", bn: "শীতের অঙ্কশালা", subject: "Mathematics", text: "The first gathering of the new year: a day of mathematics and problem solving." },
+    { start: "2027-01-01", end: "2027-01-01", title: "Shiter Onkoshala", bn: "শীতের অঙ্কশালা", subject: "Mathematics", text: "The first gathering of the new year, from 9 am at Rajbari Government High School." },
     { start: "2027-03-12", end: "2027-03-13", title: "Roboverse", bn: "রোবোভার্স", subject: "Robotics", text: "Our robotics festival returns for two days of sessions, demonstrations and student projects." },
     { start: "2027-04-23", end: "2027-04-24", title: "Math and Science Festival 2027", bn: "গণিত ও বিজ্ঞান উৎসব ২০২৭", subject: "Annual festival", main: true, text: "The biggest event of our year, held over two days for school and college students. Our target is more than 1,000 participants and visitors." },
     { start: "2027-05-21", end: "2027-05-22", title: "Kazi Motahar Hossain Chess Tournament", bn: "কাজী মোতাহার হোসেন দাবা টুর্নামেন্ট", subject: "Chess", text: "Two days of over-the-board chess for students." },
@@ -107,7 +134,7 @@ window.AGP = {
 
   /* ---------- Recent activity, newest first. "go" is the id of a past event, or "". ---------- */
   recent: [
-    { when: "December 2026", title: "Weekly math workshop", text: "Students and club members work through problems together every Friday at 9 am at Rajbari Government High School.", photo: 6, go: "" },
+    { when: "December 2026", title: "Weekly math workshop", text: "Students and club members work through problems together at Rajbari Government High School.", photo: 6, go: "" },
     { when: "23 to 24 October 2026", title: "Sharat Math Camp", text: "Two days of mathematics, ending with medals for the best performers.", photo: 29, go: "sharat-camp-2026" },
     { when: "2026", title: "Workshops in schools", text: "Club members visited school classrooms, among them Rajbari Collectorate School, with puzzles and prizes.", photo: 7, go: "school-workshops" },
     { when: "2026", title: "Roboverse 2.0", text: "Robotics talks and projector sessions, with a Roboverse notebook to work in.", photo: 10, go: "roboverse-2" },
