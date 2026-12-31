@@ -31,3 +31,10 @@ Fonts: STIX Two Text, Source Sans 3 and Tiro Bangla, all under the SIL Open Font
 ## উপদেষ্টাদের বাণী
 
 Advisors পেজে এখন ক্লাবের নিজের কথা (`about`) দেখায়। স্যারের বাণী পেলে `data.js`-এ তাঁর `message`-এ লিখে `approved: true` করে দিন, তাহলে বাণী আর নাম দেখাবে।
+
+## Event posters
+
+1. Save the poster as a JPG in `images/posters/`, for example `roboverse-2027.jpg` (4:5 shape looks best).
+2. In `data.js`, find the event and add `poster: "roboverse-2027",` (the file name without `.jpg`).
+
+The poster then shows on the Events page. An event whose date has passed moves to "Past events" by itself.

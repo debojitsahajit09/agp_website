@@ -109,7 +109,7 @@ window.AGP = {
 
   /* ---------- Upcoming events. When one is over, move it to "past". ---------- */
   upcoming: [
-    { start: "2027-01-01", end: "2027-01-01", title: "Shiter Onkoshala", bn: "শীতের অঙ্কশালা", subject: "Mathematics", text: "The first gathering of the new year, from 9 am at Rajbari Government High School." },
+    { start: "2027-01-01", end: "2027-01-01", title: "Shiter Onkoshala", bn: "শীতের অঙ্কশালা", subject: "Mathematics", where: "Rajbari Government High School, Rajbari", time: "From 9 am", poster: "shiter-onkoshala-2027", text: "The first gathering of the new year, from 9 am at Rajbari Government High School." },
     { start: "2027-03-12", end: "2027-03-13", title: "Roboverse", bn: "রোবোভার্স", subject: "Robotics", text: "Our robotics festival returns for two days of sessions, demonstrations and student projects." },
     { start: "2027-04-23", end: "2027-04-24", title: "Math and Science Festival 2027", bn: "গণিত ও বিজ্ঞান উৎসব ২০২৭", subject: "Annual festival", main: true, text: "The biggest event of our year, held over two days for school and college students. Our target is more than 1,000 participants and visitors." },
     { start: "2027-05-21", end: "2027-05-22", title: "Kazi Motahar Hossain Chess Tournament", bn: "কাজী মোতাহার হোসেন দাবা টুর্নামেন্ট", subject: "Chess", text: "Two days of over-the-board chess for students." },
@@ -141,7 +141,8 @@ window.AGP = {
     { id: "festival-1", title: "1st Math and Science Festival", bn: "প্রথম গণিত ও বিজ্ঞান উৎসব", when: "Before 2023", where: "Rajbari", kind: "Festival", figure: "500+", figureLabel: "registrations",
       happened: ["The first festival of the club", "Students from across the district on one stage"],
       text: "The festival that started it all. It brought students from across the district onto one stage and began a yearly tradition of mathematics and science in Rajbari.", more: [], photos: [] },
-    { id: "sharat-camp-2026", title: "Sharat Math Camp 2026", bn: "শরৎ ম্যাথ ক্যাম্প", when: "23 to 24 October 2026", where: "Rajbari Government High School", kind: "Camp", figure: "2", figureLabel: "days of mathematics",
+    { id: "sharat-camp-2026",
+      poster: 'sharat-camp-2026', title: "Sharat Math Camp 2026", bn: "শরৎ ম্যাথ ক্যাম্প", when: "23 to 24 October 2026", where: "Rajbari Government High School", kind: "Camp", figure: "2", figureLabel: "days of mathematics",
       text: "Our two-day autumn mathematics camp, which ended with medals for the students who did best.", more: [], photos: [[40, "A full class at the camp"], [38, "Working through a problem set"], [39, "Younger students at the camp"]] },
     { id: "weekly-workshop", title: "Weekly math workshop", bn: "সাপ্তাহিক গণিত কর্মশালা", when: "Through the year", where: "Rajbari Government High School", kind: "Workshop",
       text: "Students and club members sit down with problems together, week after week. It is where most of our members began.", more: [],
