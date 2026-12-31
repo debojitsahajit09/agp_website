@@ -145,7 +145,7 @@ window.AGP = {
       text: "Our two-day autumn mathematics camp, which ended with medals for the students who did best.", more: [], photos: [[40, "A full class at the camp"], [38, "Working through a problem set"], [39, "Younger students at the camp"]] },
     { id: "weekly-workshop", title: "Weekly math workshop", bn: "সাপ্তাহিক গণিত কর্মশালা", when: "Through the year", where: "Rajbari Government High School", kind: "Workshop",
       text: "Students and club members sit down with problems together, week after week. It is where most of our members began.", more: [],
-      photos: [[41, "A problem is explained at the board"], [42, "Students at a weekly workshop"]] },
+      photos: [[51, "A club member works through a problem at the board"], [41, "A problem is explained at the board"], [42, "Students at a weekly workshop"]] },
     { id: "roboverse-2", title: "Roboverse 2.0", bn: "রোবোভার্স ২.০", when: "2026", kind: "Robotics", figure: "2nd", figureLabel: "edition",
       text: "Our own robotics event, with talks, projector sessions and an introduction to building robots.",
       more: [],
@@ -168,7 +168,7 @@ window.AGP = {
 
   /* ---------- Recent activity, newest first. "go" is the id of a past event, or "". ---------- */
   recent: [
-    { when: "December 2026", title: "Weekly math workshop", text: "Students and club members work through problems together at Rajbari Government High School.", photo: 41, go: "weekly-workshop" },
+    { when: "December 2026", title: "Weekly math workshop", text: "Students and club members work through problems together at Rajbari Government High School.", photo: 51, go: "weekly-workshop" },
     { when: "23 to 24 October 2026", title: "Sharat Math Camp", text: "Two days of mathematics, ending with medals for the best performers.", photo: 40, go: "sharat-camp-2026" },
     { when: "2026", title: "Workshops in schools", text: "Club members visited school classrooms, among them Rajbari Collectorate School, with puzzles and prizes.", photo: 7, go: "school-workshops" },
     { when: "2026", title: "Roboverse 2.0", text: "Robotics talks and projector sessions, with a Roboverse notebook to work in.", photo: 10, go: "roboverse-2" },
@@ -178,6 +178,7 @@ window.AGP = {
 
   /* Two more photos for the gallery that belong to no single event. */
   /* Work that happens around the events. */
+  togetherPhotos: [[53, "Club members at a get-together"], [52, "Sharing a meal"]],
   behindPhotos: [[46, "Members paint the digits of pi along the road at night"]],
   extraPhotos: [[26, "Students with their medals and certificates"], [31, "Medal winners at a math festival"]],
 
