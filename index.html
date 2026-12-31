@@ -172,6 +172,7 @@ footer{margin-top:76px;padding-top:12px;padding-bottom:26px}footer .cols{gap:22p
 .ev{grid-auto-flow:dense}.ev .cv.ty+.c .bn{display:none}.tale .pb .cv{aspect-ratio:auto;background:none}.tale .pb .cv img{position:static;height:auto;display:block}
 #bi{max-height:calc(100dvh - 150px)!important;max-width:100%;width:auto!important;height:auto!important;object-fit:contain;margin-inline:auto}
 #box button[hidden]{display:none}
+.next .npos{display:block;width:78px;max-width:100%;aspect-ratio:4/5;object-fit:contain;border-radius:12px}
 </style>
 </head>
 <body>
@@ -261,7 +262,7 @@ const row=e=>`<li${e.main?' class="main"':''}>${dt(e)}<div><h3>${esc(e.title)}</
 const none='<li><p style="padding:20px">New dates will be announced here soon.</p></li>';
 const big=soon.find(e=>e.main),ev=soon.find(e=>!e.main);
 const ev2=soon.filter(e=>!e.main)[1];
-$('next').innerHTML=[ev,ev2,big].filter(Boolean).map(e=>`<a href="#events">${dt(e,e.main)}<div><small class="in2">${away(e.start)[0].toUpperCase()+away(e.start).slice(1)}</small><b>${esc(e.title)}</b><small>${esc(e.subject)}</small></div></a>`).join('');
+$('next').innerHTML=[ev,ev2,big].filter(Boolean).map(e=>`<a href="#events">${e.poster?`<img class="npos" src="images/posters/${e.poster}.jpg" alt="Poster of ${esc(e.title)}">`:dt(e,e.main)}<div><small class="in2">${away(e.start)[0].toUpperCase()+away(e.start).slice(1)}${e.poster?`, ${D(e.start).getDate()}${e.start===e.end?'':' to '+D(e.end).getDate()} ${MN[D(e.start).getMonth()]}`:''}</small><b>${esc(e.title)}</b><small>${esc(e.subject)}</small></div></a>`).join('');
 
 /* recent, festivals, others */
 const tile=(when,title,text,im,go,fig)=>{const b=`<span class="ph">${im!=null?`<img src="images/${im}.jpg" alt="" loading="lazy">`:`<span class="big"><b>${esc(fig||'')}</b></span>`}</span><span class="c"><small>${ic('cal')}${esc(when)}</small><h3>${esc(title)}</h3><p>${esc(text)}</p>${go?`<span class="gt">Read more${ic('arr')}</span>`:''}</span>`;return go?`<a href="#${go}">${b}</a>`:`<div class="n">${b}</div>`};
