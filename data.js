@@ -14,13 +14,14 @@ window.AGP = {
 
   /* ---------- Advisors. "message" is the বাণী and stays in Bangla. ---------- */
   advisors: [
-    /* draft: true shows a small "awaiting approval" line. Delete it once Sir has approved the words. */
-    { name: "Rezaul Karim", bn: "রেজাউল করিম", role: "Founder", org: "Teacher, Rajbari Government High School", draft: true,
-      message: "গণিতের ভয় কাটানোর ইচ্ছা থেকেই ২০১৭ সালে এই পাঠশালার শুরু। প্রশ্ন করতে শেখা আর নিজের চেষ্টায় সমাধান খুঁজে পাওয়ার আনন্দই এখানে সবচেয়ে বড় পাওয়া।\n\nশিক্ষার্থীদের বলব, ভুল করতে ভয় পেয়ো না। প্রতিটি ভুলই তোমাকে সঠিক উত্তরের আরও কাছে নিয়ে যায়।" },
-    { name: "Syed Siddiqur Rahman", bn: "সৈয়দ সিদ্দিকুর রহমান", role: "Advisor", org: "President, Rajbari Academy", draft: true,
-      message: "বইয়ের পড়ার বাইরেও শেখার একটি বড় জগৎ আছে। আর্যভট্ট গণিত পাঠশালা রাজবাড়ীর শিক্ষার্থীদের সেই জগতের সঙ্গে পরিচয় করিয়ে দিচ্ছে।\n\nযুক্তি দিয়ে ভাবতে শেখা একজন মানুষকে সারা জীবন পথ দেখায়। এই উদ্যোগের সঙ্গে যুক্ত সবার জন্য আমার শুভকামনা রইল।" },
-    { name: "Prof. Dr. Md. Iqbal Hossain", bn: "অধ্যাপক ডা. মো. ইকবাল হোসেন", role: "Advisor", org: "General Secretary, Rajbari Academy", draft: true,
-      message: "বিজ্ঞানের শুরু কৌতূহল থেকে, আর গণিত সেই কৌতূহলকে দেয় সঠিক পথ। এই পাঠশালার তরুণদের দেখে আমি আশাবাদী হই।\n\nনিয়মিত চর্চা করো, একে অন্যকে শেখাও, আর যা শিখলে তা মানুষের কাজে লাগাও। তোমাদের পথচলা শুভ হোক।" }
+    /* The page shows "about", which is in the club's own words.
+       When Sir has given his own message, put it in "message" and set approved: true; the page then shows it with his name. */
+    { name: "Rezaul Karim", bn: "রেজাউল করিম", approved: false, message: "",
+      about: "২০১৭ সালে রেজাউল করিম স্যারের হাত ধরে আর্যভট্ট গণিত পাঠশালার যাত্রা শুরু। শিক্ষার্থীদের মন থেকে গণিতের ভয় দূর করাই ছিল তাঁর লক্ষ্য।\n\nরাজবাড়ী সরকারি উচ্চ বিদ্যালয়ের এই শিক্ষকের দেখানো পথেই আজও প্রতি শুক্রবার শিক্ষার্থীরা একসঙ্গে বসে, প্রশ্ন করে আর নিজের চেষ্টায় সমাধান খুঁজে নেয়।" },
+    { name: "Syed Siddiqur Rahman", bn: "সৈয়দ সিদ্দিকুর রহমান", approved: false, message: "",
+      about: "রাজবাড়ী একাডেমির সভাপতি সৈয়দ সিদ্দিকুর রহমান স্যার আমাদের উপদেষ্টা।\n\nদ্বিতীয় গণিত ও বিজ্ঞান উৎসবে তিনি আমাদের সঙ্গে ছিলেন, আমাদের ম্যাগাজিনের দ্বিতীয় সংখ্যার প্রকাশনাতেও অংশ নিয়েছেন। তাঁর উপস্থিতি ও পরামর্শ আমাদের বড় অনুপ্রেরণা।" },
+    { name: "Prof. Dr. Md. Iqbal Hossain", bn: "অধ্যাপক ডা. মো. ইকবাল হোসেন", approved: false, message: "",
+      about: "অধ্যাপক ডা. মো. ইকবাল হোসেন স্যার একজন চিকিৎসক, রাজবাড়ী একাডেমির সাধারণ সম্পাদক এবং আমাদের উপদেষ্টা।\n\nউৎসবের মঞ্চে শিক্ষার্থীদের সামনে তাঁর প্রাণবন্ত উপস্থিতি আমাদের উৎসাহ দেয়। এগিয়ে চলার পথে তাঁর পরামর্শ আমাদের সাহস জোগায়।" }
   ],
 
   /* Messages from the two office-holders, also in Bangla. */

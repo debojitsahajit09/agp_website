@@ -30,4 +30,4 @@ Fonts: STIX Two Text, Source Sans 3 and Tiro Bangla, all under the SIL Open Font
 
 ## উপদেষ্টাদের বাণী
 
-এখনকার বাণীগুলো খসড়া। স্যার অনুমোদন দিলে `data.js`-এ তাঁর নামের পাশের `draft: true,` মুছে দিন, তাহলে "অনুমোদনের অপেক্ষায়" লেখাটি চলে যাবে।
+Advisors পেজে এখন ক্লাবের নিজের কথা (`about`) দেখায়। স্যারের বাণী পেলে `data.js`-এ তাঁর `message`-এ লিখে `approved: true` করে দিন, তাহলে বাণী আর নাম দেখাবে।
