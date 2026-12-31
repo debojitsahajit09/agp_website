@@ -14,9 +14,13 @@ window.AGP = {
 
   /* ---------- Advisors. "message" is the বাণী and stays in Bangla. ---------- */
   advisors: [
-    { name: "Rezaul Karim", bn: "রেজাউল করিম", role: "Founder", org: "Teacher, Rajbari Government High School", message: "" },
-    { name: "", bn: "", role: "Advisor", org: "", message: "" },
-    { name: "", bn: "", role: "Advisor", org: "", message: "" }
+    /* draft: true shows a small "awaiting approval" line. Delete it once Sir has approved the words. */
+    { name: "Rezaul Karim", bn: "রেজাউল করিম", role: "Founder", org: "Teacher, Rajbari Government High School", draft: true,
+      message: "গণিতের ভয় কাটানোর ইচ্ছা থেকেই ২০১৭ সালে এই পাঠশালার শুরু। প্রশ্ন করতে শেখা আর নিজের চেষ্টায় সমাধান খুঁজে পাওয়ার আনন্দই এখানে সবচেয়ে বড় পাওয়া।\n\nশিক্ষার্থীদের বলব, ভুল করতে ভয় পেয়ো না। প্রতিটি ভুলই তোমাকে সঠিক উত্তরের আরও কাছে নিয়ে যায়।" },
+    { name: "Syed Siddiqur Rahman", bn: "সৈয়দ সিদ্দিকুর রহমান", role: "Advisor", org: "President, Rajbari Academy", draft: true,
+      message: "বইয়ের পড়ার বাইরেও শেখার একটি বড় জগৎ আছে। আর্যভট্ট গণিত পাঠশালা রাজবাড়ীর শিক্ষার্থীদের সেই জগতের সঙ্গে পরিচয় করিয়ে দিচ্ছে।\n\nযুক্তি দিয়ে ভাবতে শেখা একজন মানুষকে সারা জীবন পথ দেখায়। এই উদ্যোগের সঙ্গে যুক্ত সবার জন্য আমার শুভকামনা রইল।" },
+    { name: "Prof. Dr. Md. Iqbal Hossain", bn: "অধ্যাপক ডা. মো. ইকবাল হোসেন", role: "Advisor", org: "General Secretary, Rajbari Academy", draft: true,
+      message: "বিজ্ঞানের শুরু কৌতূহল থেকে, আর গণিত সেই কৌতূহলকে দেয় সঠিক পথ। এই পাঠশালার তরুণদের দেখে আমি আশাবাদী হই।\n\nনিয়মিত চর্চা করো, একে অন্যকে শেখাও, আর যা শিখলে তা মানুষের কাজে লাগাও। তোমাদের পথচলা শুভ হোক।" }
   ],
 
   /* Messages from the two office-holders, also in Bangla. */
@@ -128,11 +132,11 @@ window.AGP = {
       text: "A full day of examinations, discussion and prize giving at Rajbari Government High School, with Professor Dr. Mohammad Kaykobad among the guests.",
       more: ["Guests visited the examination halls and spoke with students. Winners received medals and certificates at the closing ceremony."],
       photos: [[13, "Winners with their certificates and medals"], [45, "The guests on the main stage"], [23, "Participants gather on the festival ground"], [33, "Prize giving on the main stage"], [3, "Guests are welcomed with flowers"], [14, "Students with guests and organisers"], [5, "Guests visit an examination hall"]] },
-    { id: "festival-2", title: "2nd Math and Science Festival", bn: "দ্বিতীয় গণিত ও বিজ্ঞান উৎসব", when: "2023", where: "Rajbari", kind: "Festival", figure: "950+", figureLabel: "registrations",
+    { id: "festival-2", title: "2nd Math and Science Festival", bn: "দ্বিতীয় গণিত ও বিজ্ঞান উৎসব", when: "27 October 2023", where: "Rajbari Government High School", kind: "Festival", figure: "950+", figureLabel: "registrations",
       happened: ["Written examinations", "Rubik's Cube contest", "Student project exhibition", "Launch of our second magazine"],
       text: "Our largest festival so far, with written examinations, a Rubik's Cube contest and a student project exhibition. Professor Dr. Mohammad Kaykobad attended.",
       more: ["The second issue of our magazine was published for the occasion."],
-      photos: [[22, "The crowd at the main stage"], [0, "Prize giving on stage"], [35, "Organisers and volunteers"], [25, "A guest addresses the students"], [17, "Guests visit the project exhibition"], [28, "The Rubik's Cube contest"], [16, "Cover of the second issue of our magazine"], [32, "Rubik's Cube contestants"]] },
+      photos: [[22, "The crowd at the main stage"], [0, "Prize giving on stage"], [35, "Organisers and volunteers"], [25, "A guest addresses the students"], [50, "Guests launch the second issue of our magazine"], [49, "A guest looks closely at a student's telescope model"], [47, "A commemorative crest is presented to a guest"], [48, "Guests are shown around the wall magazines and projects"], [17, "Guests visit the project exhibition"], [28, "The Rubik's Cube contest"], [16, "Cover of the second issue of our magazine"], [32, "Rubik's Cube contestants"]] },
     { id: "festival-1", title: "1st Math and Science Festival", bn: "প্রথম গণিত ও বিজ্ঞান উৎসব", when: "Before 2023", where: "Rajbari", kind: "Festival", figure: "500+", figureLabel: "registrations",
       happened: ["The first festival of the club", "Students from across the district on one stage"],
       text: "The festival that started it all. It brought students from across the district onto one stage and began a yearly tradition of mathematics and science in Rajbari.", more: [], photos: [] },
@@ -172,6 +176,8 @@ window.AGP = {
   ],
 
   /* Two more photos for the gallery that belong to no single event. */
+  /* Work that happens around the events. */
+  behindPhotos: [[46, "Members paint the digits of pi along the road at night"]],
   extraPhotos: [[26, "Students with their medals and certificates"], [31, "Medal winners at a math festival"]],
 
   /* ---------- Friday classes in 2027. One subject means a two-hour Ramadan class. ---------- */

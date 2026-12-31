@@ -27,3 +27,7 @@ Fonts: STIX Two Text, Source Sans 3 and Tiro Bangla, all under the SIL Open Font
    `["Notes, 8 January", "notes/physics-8-january.pdf", "Motion in a straight line"]`
 
 নোটটি Resources পেজে ওই বিষয়ের সবার ওপরে দেখাবে।
+
+## উপদেষ্টাদের বাণী
+
+এখনকার বাণীগুলো খসড়া। স্যার অনুমোদন দিলে `data.js`-এ তাঁর নামের পাশের `draft: true,` মুছে দিন, তাহলে "অনুমোদনের অপেক্ষায়" লেখাটি চলে যাবে।
